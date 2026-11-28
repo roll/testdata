@@ -56,3 +56,5 @@ data/table-10x10M.csv
 data/table-10x10M-invalid.csv
 data/table-5x10M.csv
 data/table-5x10M-invalid.csv
+data/NYC_311*
+data/311_Service_Requests*
