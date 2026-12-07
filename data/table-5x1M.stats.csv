@@ -1,0 +1,6 @@
+field,type,is_ascii,sum,min,max,range,sort_order,sortiness,min_length,max_length,sum_length,avg_length,stddev_length,variance_length,cv_length,mean,sem,geometric_mean,harmonic_mean,stddev,variance,cv,nullcount,max_precision,sparsity,cardinality,uniqueness_ratio
+0,String,true,,0000bem49,zzzzso2jq,,Unsorted,0,9,9,9000000,9,0,0,0,,,,,,,,0,,0,1000000,1
+1,Integer,,55014876727,10000,99999,89999,Unsorted,0.0007,,,,,,,,55014.8767,25.9856,47526.4559,39095.3005,25985.5968,675251239.6155,47.2338,0,,0,89999,0.09
+2,Float,,549580750.459,100.0,999.0,899,Unsorted,0.0004,,,,,,,,549.5808,0.2596,474.775,390.5804,259.5872,67385.5271,47.2337,0,3,0,472912,0.4729
+3,String,true,,false,true,,Unsorted,0.4995,4,5,4500357,4.5004,0.5,0.25,0.1111,,,,,,,,0,,0,2,0
+4,String,true,,1920-04-23T01:48:52Z,2020-03-29T10:52:42Z,,Unsorted,0,20,20,20000000,20,0,0,0,,,,,,,,0,,0,999677,0.9997
